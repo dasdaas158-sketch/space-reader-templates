@@ -1,1 +1,126 @@
-
+{
+  "id": "resume_02",
+  "pageWidth": 595,
+  "pageHeight": 842,
+  "backgroundColor": "#FFFFFF",
+  "elements": [
+    {
+      "type": "image",
+      "id": "avatar_02",
+      "x": 45,
+      "y": 40,
+      "width": 85,
+      "height": 85,
+      "isCircle": true,
+      "imageUrl": ""
+    },
+    {
+      "type": "text",
+      "id": "name_02",
+      "text": "ARJUN SEN",
+      "x": 150,
+      "y": 48,
+      "width": 380,
+      "fontSize": 24,
+      "color": "#1A56DB",
+      "isBold": true,
+      "align": "left"
+    },
+    {
+      "type": "text",
+      "id": "role_02",
+      "text": "Software Developer  |  Kolkata, West Bengal",
+      "x": 150,
+      "y": 82,
+      "width": 380,
+      "fontSize": 12,
+      "color": "#475467",
+      "isBold": false,
+      "align": "left"
+    },
+    {
+      "type": "text",
+      "id": "contact_02",
+      "text": "Email: arjun@example.com   •   Phone: +91 98300 00000",
+      "x": 150,
+      "y": 104,
+      "width": 380,
+      "fontSize": 10,
+      "color": "#667085",
+      "isBold": false,
+      "align": "left"
+    },
+    {
+      "type": "text",
+      "id": "career_obj_title",
+      "text": "CAREER OBJECTIVE",
+      "x": 45,
+      "y": 160,
+      "width": 500,
+      "fontSize": 13,
+      "color": "#1A56DB",
+      "isBold": true,
+      "align": "left"
+    },
+    {
+      "type": "text",
+      "id": "career_obj_text",
+      "text": "Detail-oriented professional seeking a challenging role to apply technical problem-solving and project execution skills.",
+      "x": 45,
+      "y": 182,
+      "width": 500,
+      "fontSize": 11,
+      "color": "#1A1A1A",
+      "isBold": false,
+      "align": "left"
+    },
+    {
+      "type": "text",
+      "id": "work_title",
+      "text": "WORK EXPERIENCE",
+      "x": 45,
+      "y": 245,
+      "width": 500,
+      "fontSize": 13,
+      "color": "#1A56DB",
+      "isBold": true,
+      "align": "left"
+    },
+    {
+      "type": "text",
+      "id": "work_text",
+      "text": "Lead Developer — Tech Solutions (2024 - Present)\n• Built scalable Android applications in Kotlin.\n• Improved app rendering speed by 40%.",
+      "x": 45,
+      "y": 268,
+      "width": 500,
+      "fontSize": 11,
+      "color": "#1A1A1A",
+      "isBold": false,
+      "align": "left"
+    },
+    {
+      "type": "text",
+      "id": "edu_title_02",
+      "text": "EDUCATION & QUALIFICATIONS",
+      "x": 45,
+      "y": 360,
+      "width": 500,
+      "fontSize": 13,
+      "color": "#1A56DB",
+      "isBold": true,
+      "align": "left"
+    },
+    {
+      "type": "text",
+      "id": "edu_text_02",
+      "text": "B.Tech / Undergraduate Degree — First Class\nCompleted in 2024",
+      "x": 45,
+      "y": 384,
+      "width": 500,
+      "fontSize": 11,
+      "color": "#1A1A1A",
+      "isBold": false,
+      "align": "left"
+    }
+  ]
+}
