@@ -1,19 +1,229 @@
 {
-  "version": 1,
+  "version": 3,
   "templates": [
     {
       "id": "resume_01",
       "category": "Resume",
       "title": "Modern Product Manager",
-      "thumbnailUrl": "https://cdn.jsdelivr.net/gh/dasdaas158-sketch/space-reader-templates@main/thumbnails/resume_01.png",
+      "thumbnailUrl": "https://cdn.jsdelivr.net/gh/dasdaas158-sketch/space-reader-templates@main/templates/thumbnails/resume_01.png",
       "jsonUrl": "https://cdn.jsdelivr.net/gh/dasdaas158-sketch/space-reader-templates@main/templates/resume_01.json"
+    },
+    {
+      "id": "resume_02",
+      "category": "Resume",
+      "title": "Executive Clean Resume",
+      "thumbnailUrl": "https://cdn.jsdelivr.net/gh/dasdaas158-sketch/space-reader-templates@main/templates/thumbnails/resume_02.png",
+      "jsonUrl": "https://cdn.jsdelivr.net/gh/dasdaas158-sketch/space-reader-templates@main/templates/resume_02.json"
+    },
+    {
+      "id": "resume_03",
+      "category": "Resume",
+      "title": "Minimalist Split Resume",
+      "thumbnailUrl": "https://cdn.jsdelivr.net/gh/dasdaas158-sketch/space-reader-templates@main/templates/thumbnails/resume_03.png",
+      "jsonUrl": "https://cdn.jsdelivr.net/gh/dasdaas158-sketch/space-reader-templates@main/templates/resume_03.json"
+    },
+    {
+      "id": "resume_04",
+      "category": "Resume",
+      "title": "Dark Sidebar Professional",
+      "thumbnailUrl": "https://cdn.jsdelivr.net/gh/dasdaas158-sketch/space-reader-templates@main/templates/thumbnails/resume_04.png",
+      "jsonUrl": "https://cdn.jsdelivr.net/gh/dasdaas158-sketch/space-reader-templates@main/templates/resume_04.json"
+    },
+    {
+      "id": "resume_05",
+      "category": "Resume",
+      "title": "Blue Header Modern CV",
+      "thumbnailUrl": "https://cdn.jsdelivr.net/gh/dasdaas158-sketch/space-reader-templates@main/templates/thumbnails/resume_05.png",
+      "jsonUrl": "https://cdn.jsdelivr.net/gh/dasdaas158-sketch/space-reader-templates@main/templates/resume_05.json"
+    },
+    {
+      "id": "resume_06",
+      "category": "Resume",
+      "title": "Corporate Two-Column CV",
+      "thumbnailUrl": "https://cdn.jsdelivr.net/gh/dasdaas158-sketch/space-reader-templates@main/templates/thumbnails/resume_06.png",
+      "jsonUrl": "https://cdn.jsdelivr.net/gh/dasdaas158-sketch/space-reader-templates@main/templates/resume_06.json"
+    },
+    {
+      "id": "resume_07",
+      "category": "Resume",
+      "title": "Creative Designer Resume",
+      "thumbnailUrl": "https://cdn.jsdelivr.net/gh/dasdaas158-sketch/space-reader-templates@main/templates/thumbnails/resume_07.png",
+      "jsonUrl": "https://cdn.jsdelivr.net/gh/dasdaas158-sketch/space-reader-templates@main/templates/resume_07.json"
+    },
+    {
+      "id": "resume_08",
+      "category": "Resume",
+      "title": "Classic Academic CV",
+      "thumbnailUrl": "https://cdn.jsdelivr.net/gh/dasdaas158-sketch/space-reader-templates@main/templates/thumbnails/resume_08.png",
+      "jsonUrl": "https://cdn.jsdelivr.net/gh/dasdaas158-sketch/space-reader-templates@main/templates/resume_08.json"
+    },
+    {
+      "id": "resume_09",
+      "category": "Resume",
+      "title": "Tech & Engineering CV",
+      "thumbnailUrl": "https://cdn.jsdelivr.net/gh/dasdaas158-sketch/space-reader-templates@main/templates/thumbnails/resume_09.png",
+      "jsonUrl": "https://cdn.jsdelivr.net/gh/dasdaas158-sketch/space-reader-templates@main/templates/resume_09.json"
+    },
+    {
+      "id": "resume_10",
+      "category": "Resume",
+      "title": "Fresh Graduate Resume",
+      "thumbnailUrl": "https://cdn.jsdelivr.net/gh/dasdaas158-sketch/space-reader-templates@main/templates/thumbnails/resume_10.png",
+      "jsonUrl": "https://cdn.jsdelivr.net/gh/dasdaas158-sketch/space-reader-templates@main/templates/resume_10.json"
+    },
+    {
+      "id": "resume_11",
+      "category": "Resume",
+      "title": "Senior Leadership Resume",
+      "thumbnailUrl": "https://cdn.jsdelivr.net/gh/dasdaas158-sketch/space-reader-templates@main/templates/thumbnails/resume_11.png",
+      "jsonUrl": "https://cdn.jsdelivr.net/gh/dasdaas158-sketch/space-reader-templates@main/templates/resume_11.json"
     },
     {
       "id": "letter_01",
       "category": "Letter",
-      "title": "Formal Business Letter",
-      "thumbnailUrl": "https://cdn.jsdelivr.net/gh/dasdaas158-sketch/space-reader-templates@main/thumbnails/letter_01.png",
+      "title": "Corporate Proposal Letter",
+      "thumbnailUrl": "https://cdn.jsdelivr.net/gh/dasdaas158-sketch/space-reader-templates@main/templates/thumbnails/letter_01.png",
       "jsonUrl": "https://cdn.jsdelivr.net/gh/dasdaas158-sketch/space-reader-templates@main/templates/letter_01.json"
+    },
+    {
+      "id": "letter_02",
+      "category": "Letter",
+      "title": "Floral Personal Letter",
+      "thumbnailUrl": "https://cdn.jsdelivr.net/gh/dasdaas158-sketch/space-reader-templates@main/templates/thumbnails/letter_02.png",
+      "jsonUrl": "https://cdn.jsdelivr.net/gh/dasdaas158-sketch/space-reader-templates@main/templates/letter_02.json"
+    },
+    {
+      "id": "letter_03",
+      "category": "Letter",
+      "title": "Two-Column Business Letter",
+      "thumbnailUrl": "https://cdn.jsdelivr.net/gh/dasdaas158-sketch/space-reader-templates@main/templates/thumbnails/letter_03.png",
+      "jsonUrl": "https://cdn.jsdelivr.net/gh/dasdaas158-sketch/space-reader-templates@main/templates/letter_03.json"
+    },
+    {
+      "id": "letter_04",
+      "category": "Letter",
+      "title": "Standard Fax Cover Sheet",
+      "thumbnailUrl": "https://cdn.jsdelivr.net/gh/dasdaas158-sketch/space-reader-templates@main/templates/thumbnails/letter_04.png",
+      "jsonUrl": "https://cdn.jsdelivr.net/gh/dasdaas158-sketch/space-reader-templates@main/templates/letter_04.json"
+    },
+    {
+      "id": "letter_05",
+      "category": "Letter",
+      "title": "Executive Company Letterhead",
+      "thumbnailUrl": "https://cdn.jsdelivr.net/gh/dasdaas158-sketch/space-reader-templates@main/templates/thumbnails/letter_05.png",
+      "jsonUrl": "https://cdn.jsdelivr.net/gh/dasdaas158-sketch/space-reader-templates@main/templates/letter_05.json"
+    },
+    {
+      "id": "letter_06",
+      "category": "Letter",
+      "title": "Personal Reminder Note",
+      "thumbnailUrl": "https://cdn.jsdelivr.net/gh/dasdaas158-sketch/space-reader-templates@main/templates/thumbnails/letter_06.png",
+      "jsonUrl": "https://cdn.jsdelivr.net/gh/dasdaas158-sketch/space-reader-templates@main/templates/letter_06.json"
+    },
+    {
+      "id": "letter_07",
+      "category": "Letter",
+      "title": "Minimalist Office Fax",
+      "thumbnailUrl": "https://cdn.jsdelivr.net/gh/dasdaas158-sketch/space-reader-templates@main/templates/thumbnails/letter_07.png",
+      "jsonUrl": "https://cdn.jsdelivr.net/gh/dasdaas158-sketch/space-reader-templates@main/templates/letter_07.json"
+    },
+    {
+      "id": "letter_08",
+      "category": "Letter",
+      "title": "Signed Formal Letter",
+      "thumbnailUrl": "https://cdn.jsdelivr.net/gh/dasdaas158-sketch/space-reader-templates@main/templates/thumbnails/letter_08.png",
+      "jsonUrl": "https://cdn.jsdelivr.net/gh/dasdaas158-sketch/space-reader-templates@main/templates/letter_08.json"
+    },
+    {
+      "id": "letter_09",
+      "category": "Letter",
+      "title": "Botanical Greeting Letter",
+      "thumbnailUrl": "https://cdn.jsdelivr.net/gh/dasdaas158-sketch/space-reader-templates@main/templates/thumbnails/letter_09.png",
+      "jsonUrl": "https://cdn.jsdelivr.net/gh/dasdaas158-sketch/space-reader-templates@main/templates/letter_09.json"
+    },
+    {
+      "id": "letter_10",
+      "category": "Letter",
+      "title": "Business Proposal Header",
+      "thumbnailUrl": "https://cdn.jsdelivr.net/gh/dasdaas158-sketch/space-reader-templates@main/templates/thumbnails/letter_10.png",
+      "jsonUrl": "https://cdn.jsdelivr.net/gh/dasdaas158-sketch/space-reader-templates@main/templates/letter_10.json"
+    },
+    {
+      "id": "letter_11",
+      "category": "Letter",
+      "title": "Modern Client Cover Letter",
+      "thumbnailUrl": "https://cdn.jsdelivr.net/gh/dasdaas158-sketch/space-reader-templates@main/templates/thumbnails/letter_11.png",
+      "jsonUrl": "https://cdn.jsdelivr.net/gh/dasdaas158-sketch/space-reader-templates@main/templates/letter_11.json"
+    },
+    {
+      "id": "letter_12",
+      "category": "Letter",
+      "title": "Partner Inquiry Letter",
+      "thumbnailUrl": "https://cdn.jsdelivr.net/gh/dasdaas158-sketch/space-reader-templates@main/templates/thumbnails/letter_12.png",
+      "jsonUrl": "https://cdn.jsdelivr.net/gh/dasdaas158-sketch/space-reader-templates@main/templates/letter_12.json"
+    },
+    {
+      "id": "briefing_01",
+      "category": "Briefing",
+      "title": "Executive Briefing Note",
+      "thumbnailUrl": "https://cdn.jsdelivr.net/gh/dasdaas158-sketch/space-reader-templates@main/templates/thumbnails/briefing_01.png",
+      "jsonUrl": "https://cdn.jsdelivr.net/gh/dasdaas158-sketch/space-reader-templates@main/templates/briefing_01.json"
+    },
+    {
+      "id": "briefing_02",
+      "category": "Briefing",
+      "title": "Weekly Project Status",
+      "thumbnailUrl": "https://cdn.jsdelivr.net/gh/dasdaas158-sketch/space-reader-templates@main/templates/thumbnails/briefing_02.png",
+      "jsonUrl": "https://cdn.jsdelivr.net/gh/dasdaas158-sketch/space-reader-templates@main/templates/briefing_02.json"
+    },
+    {
+      "id": "briefing_03",
+      "category": "Briefing",
+      "title": "Client Meeting Summary",
+      "thumbnailUrl": "https://cdn.jsdelivr.net/gh/dasdaas158-sketch/space-reader-templates@main/templates/thumbnails/briefing_03.png",
+      "jsonUrl": "https://cdn.jsdelivr.net/gh/dasdaas158-sketch/space-reader-templates@main/templates/briefing_03.json"
+    },
+    {
+      "id": "briefing_04",
+      "category": "Briefing",
+      "title": "Strategic Action Brief",
+      "thumbnailUrl": "https://cdn.jsdelivr.net/gh/dasdaas158-sketch/space-reader-templates@main/templates/thumbnails/briefing_04.png",
+      "jsonUrl": "https://cdn.jsdelivr.net/gh/dasdaas158-sketch/space-reader-templates@main/templates/briefing_04.json"
+    },
+    {
+      "id": "poster_01",
+      "category": "Poster",
+      "title": "Event Announcement Poster",
+      "thumbnailUrl": "https://cdn.jsdelivr.net/gh/dasdaas158-sketch/space-reader-templates@main/templates/thumbnails/poster_01.png",
+      "jsonUrl": "https://cdn.jsdelivr.net/gh/dasdaas158-sketch/space-reader-templates@main/templates/poster_01.json"
+    },
+    {
+      "id": "poster_02",
+      "category": "Poster",
+      "title": "Business Workshop Flyer",
+      "thumbnailUrl": "https://cdn.jsdelivr.net/gh/dasdaas158-sketch/space-reader-templates@main/templates/thumbnails/poster_02.png",
+      "jsonUrl": "https://cdn.jsdelivr.net/gh/dasdaas158-sketch/space-reader-templates@main/templates/poster_02.json"
+    },
+    {
+      "id": "poster_03",
+      "category": "Poster",
+      "title": "Special Offer Promo Poster",
+      "thumbnailUrl": "https://cdn.jsdelivr.net/gh/dasdaas158-sketch/space-reader-templates@main/templates/thumbnails/poster_03.png",
+      "jsonUrl": "https://cdn.jsdelivr.net/gh/dasdaas158-sketch/space-reader-templates@main/templates/poster_03.json"
+    },
+    {
+      "id": "poster_04",
+      "category": "Poster",
+      "title": "Seminar & Conference Notice",
+      "thumbnailUrl": "https://cdn.jsdelivr.net/gh/dasdaas158-sketch/space-reader-templates@main/templates/thumbnails/poster_04.png",
+      "jsonUrl": "https://cdn.jsdelivr.net/gh/dasdaas158-sketch/space-reader-templates@main/templates/poster_04.json"
+    },
+    {
+      "id": "poster_05",
+      "category": "Poster",
+      "title": "Community Notice Poster",
+      "thumbnailUrl": "https://cdn.jsdelivr.net/gh/dasdaas158-sketch/space-reader-templates@main/templates/thumbnails/poster_05.png",
+      "jsonUrl": "https://cdn.jsdelivr.net/gh/dasdaas158-sketch/space-reader-templates@main/templates/poster_05.json"
     }
   ]
 }
