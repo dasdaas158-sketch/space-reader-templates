@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "templates": [
+    {
+      "id": "resume_01",
+      "category": "Resume",
+      "title": "Modern Product Manager",
+      "thumbnailUrl": "https://cdn.jsdelivr.net/gh/dasdaas158-sketch/space-reader-templates@main/thumbnails/resume_01.png",
+      "jsonUrl": "https://cdn.jsdelivr.net/gh/dasdaas158-sketch/space-reader-templates@main/templates/resume_01.json"
+    },
+    {
+      "id": "letter_01",
+      "category": "Letter",
+      "title": "Formal Business Letter",
+      "thumbnailUrl": "https://cdn.jsdelivr.net/gh/dasdaas158-sketch/space-reader-templates@main/thumbnails/letter_01.png",
+      "jsonUrl": "https://cdn.jsdelivr.net/gh/dasdaas158-sketch/space-reader-templates@main/templates/letter_01.json"
+    }
+  ]
+}
