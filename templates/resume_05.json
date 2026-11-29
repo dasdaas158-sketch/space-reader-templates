@@ -85,4 +85,24 @@
     {"type": "text", "id": "job_3_company", "text": "Studio Shodwe", "x": 236.0, "y": 522.0, "width": 210.0, "fontSize": 9.5, "color": "#2B3440", "isBold": true, "align": "left"},
     {"type": "text", "id": "job_3_date", "text": "2024 - 2025", "x": 454.0, "y": 523.0, "width": 110.0, "fontSize": 8.2, "color": "#2B3440", "isBold": false, "align": "right"},
     {"type": "text", "id": "job_3_role", "text": "Marketing Manager & Specialist", "x": 236.0, "y": 537.0, "width": 260.0, "fontSize": 9.0, "color": "#334155", "isBold": false, "align": "left"},
-    {"type": "text", "id": "job_3_bullets", "text": "•  Develop and maintain strong relationships with partners, agencies,
+    {"type": "text", "id": "job_3_bullets", "text": "•  Develop and maintain strong relationships with partners, agencies, and vendors to support marketing initiatives.\n•  Monitor and maintain brand consistency across all marketing channels and materials.", "x": 241.0, "y": 554.0, "width": 323.0, "fontSize": 8.2, "color": "#334155", "isBold": false, "align": "left"},
+
+    {"type": "image", "id": "icon_edu", "x": 199.0, "y": 672.0, "width": 20.0, "height": 20.0, "isCircle": true, "locked": true, "imageUrl": ""},
+    {"type": "shape", "id": "timeline_edu", "x": 208.5, "y": 692.0, "width": 1.0, "height": 116.0, "locked": true, "backgroundColor": "#94A3B8"},
+    {"type": "image", "id": "dot_edu_1", "x": 206.5, "y": 713.0, "width": 5.0, "height": 5.0, "isCircle": true, "locked": true, "imageUrl": ""},
+    {"type": "image", "id": "dot_edu_2", "x": 206.5, "y": 771.0, "width": 5.0, "height": 5.0, "isCircle": true, "locked": true, "imageUrl": ""},
+
+    {"type": "text", "id": "edu_heading", "text": "EDUCATION", "x": 236.0, "y": 674.0, "width": 200.0, "fontSize": 12.5, "color": "#2B3440", "isBold": true, "align": "left"},
+    {"type": "shape", "id": "line_edu", "x": 236.0, "y": 694.0, "width": 328.0, "height": 1.0, "locked": true, "backgroundColor": "#94A3B8"},
+
+    {"type": "text", "id": "edu_1_deg", "text": "Master of Business Management", "x": 236.0, "y": 710.0, "width": 235.0, "fontSize": 9.5, "color": "#2B3440", "isBold": true, "align": "left"},
+    {"type": "text", "id": "edu_1_date", "text": "2029 - 2031", "x": 474.0, "y": 711.0, "width": 90.0, "fontSize": 8.2, "color": "#2B3440", "isBold": false, "align": "right"},
+    {"type": "text", "id": "edu_1_uni", "text": "School of business | Wardiere University", "x": 236.0, "y": 725.0, "width": 260.0, "fontSize": 9.0, "color": "#334155", "isBold": false, "align": "left"},
+    {"type": "text", "id": "edu_1_gpa", "text": "GPA: 3.8 / 4.0", "x": 236.0, "y": 740.0, "width": 150.0, "fontSize": 8.5, "color": "#2B3440", "isBold": false, "align": "left"},
+
+    {"type": "text", "id": "edu_2_deg", "text": "Bachelor of Business Management", "x": 236.0, "y": 768.0, "width": 235.0, "fontSize": 9.5, "color": "#2B3440", "isBold": true, "align": "left"},
+    {"type": "text", "id": "edu_2_date", "text": "2025 - 2029", "x": 474.0, "y": 769.0, "width": 90.0, "fontSize": 8.2, "color": "#2B3440", "isBold": false, "align": "right"},
+    {"type": "text", "id": "edu_2_uni", "text": "School of business | Wardiere University", "x": 236.0, "y": 783.0, "width": 260.0, "fontSize": 9.0, "color": "#334155", "isBold": false, "align": "left"},
+    {"type": "text", "id": "edu_2_gpa", "text": "GPA: 3.8 / 4.0", "x": 236.0, "y": 798.0, "width": 150.0, "fontSize": 8.5, "color": "#2B3440", "isBold": false, "align": "left"}
+  ]
+}
