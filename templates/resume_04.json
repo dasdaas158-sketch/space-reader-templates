@@ -1,0 +1,71 @@
+{
+  "id": "resume_04",
+  "pageWidth": 595,
+  "pageHeight": 842,
+  "backgroundColor": "#FFFFFF",
+  "elements": [
+    {"type": "shape", "id": "sidebar_bg", "x": 0.0, "y": 0.0, "width": 205.3, "height": 842.0, "locked": true, "backgroundColor": "#092B4A", "cornerRadius": 0.0},
+    {"type": "image", "id": "profile_pic", "x": 39.0, "y": 42.0, "width": 127.3, "height": 127.3, "isCircle": true, "locked": false, "imageUrl": ""},
+
+    {"type": "text", "id": "dob_text", "text": "15/10/1995", "x": 41.0, "y": 204.0, "width": 120.0, "fontSize": 8.5, "color": "#E2E8F0", "isBold": false, "align": "left"},
+    {"type": "text", "id": "about_heading", "text": "ABOUT ME", "x": 41.0, "y": 238.0, "width": 145.0, "fontSize": 11.5, "color": "#FFFFFF", "isBold": false, "align": "left"},
+    {"type": "text", "id": "about_body", "text": "Passionate about graphic design and in love with children's illustration. I have carried out several design projects for books, magazines, and documents.", "x": 41.0, "y": 262.0, "width": 145.0, "fontSize": 8.8, "color": "#E2E8F0", "isBold": false, "align": "left"},
+
+    {"type": "shape", "id": "sidebar_line_1", "x": 41.0, "y": 362.0, "width": 164.3, "height": 1.0, "locked": true, "backgroundColor": "#FFFFFF"},
+    {"type": "text", "id": "more_info_heading", "text": "MORE INFORMATION", "x": 41.0, "y": 385.0, "width": 150.0, "fontSize": 11.5, "color": "#FFFFFF", "isBold": false, "align": "left"},
+    {"type": "text", "id": "more_info_list", "text": "- Driver's license.\n- Own vehicle.\n- Full availability.", "x": 41.0, "y": 412.0, "width": 145.0, "fontSize": 8.8, "color": "#E2E8F0", "isBold": false, "align": "left"},
+
+    {"type": "shape", "id": "sidebar_line_2", "x": 41.0, "y": 492.0, "width": 164.3, "height": 1.0, "locked": true, "backgroundColor": "#FFFFFF"},
+    {"type": "text", "id": "contact_heading", "text": "CONTACT", "x": 41.0, "y": 515.0, "width": 140.0, "fontSize": 11.5, "color": "#FFFFFF", "isBold": false, "align": "left"},
+
+    {"type": "image", "id": "icon_phone", "x": 41.0, "y": 543.0, "width": 22.0, "height": 22.0, "isCircle": true, "locked": true, "imageUrl": ""},
+    {"type": "text", "id": "phone", "text": "+123-456-7890", "x": 70.0, "y": 548.5, "width": 125.0, "fontSize": 8.8, "color": "#FFFFFF", "isBold": false, "align": "left"},
+
+    {"type": "image", "id": "icon_email", "x": 41.0, "y": 577.0, "width": 22.0, "height": 22.0, "isCircle": true, "locked": true, "imageUrl": ""},
+    {"type": "text", "id": "email", "text": "hello@reallygreatsite.com", "x": 70.0, "y": 582.5, "width": 130.0, "fontSize": 8.5, "color": "#FFFFFF", "isBold": false, "align": "left"},
+
+    {"type": "image", "id": "icon_location", "x": 41.0, "y": 611.0, "width": 22.0, "height": 22.0, "isCircle": true, "locked": true, "imageUrl": ""},
+    {"type": "text", "id": "address", "text": "123 Anywhere St., Any City", "x": 70.0, "y": 616.5, "width": 130.0, "fontSize": 8.5, "color": "#FFFFFF", "isBold": false, "align": "left"},
+
+    {"type": "text", "id": "full_name", "text": "Shawn Garcia", "x": 242.0, "y": 58.0, "width": 311.0, "fontSize": 31.0, "color": "#092B4A", "isBold": true, "align": "left"},
+    {"type": "text", "id": "job_title", "text": "Designer and illustrator", "x": 242.0, "y": 98.0, "width": 280.0, "fontSize": 14.5, "color": "#334155", "isBold": false, "align": "left"},
+
+    {"type": "shape", "id": "right_line_1", "x": 242.0, "y": 158.0, "width": 311.0, "height": 1.0, "locked": true, "backgroundColor": "#1E293B"},
+    {"type": "text", "id": "work_heading", "text": "WORK EXPERIENCE", "x": 242.0, "y": 180.0, "width": 250.0, "fontSize": 11.5, "color": "#092B4A", "isBold": false, "align": "left"},
+
+    {"type": "text", "id": "job_1_title", "text": "Content creator", "x": 242.0, "y": 206.0, "width": 280.0, "fontSize": 9.5, "color": "#092B4A", "isBold": true, "align": "left"},
+    {"type": "text", "id": "job_1_company", "text": "Content Company, S.L. | September 2019 - June 2021", "x": 242.0, "y": 220.0, "width": 311.0, "fontSize": 9.0, "color": "#334155", "isBold": false, "align": "left"},
+    {"type": "text", "id": "job_1_bullets", "text": "- Social media management and design.\n- Web design.\n- Design of posters, flyers, etc.\n- Mobile app design.", "x": 242.0, "y": 238.0, "width": 311.0, "fontSize": 8.8, "color": "#334155", "isBold": false, "align": "left"},
+
+    {"type": "text", "id": "job_2_title", "text": "Social media manager", "x": 242.0, "y": 302.0, "width": 280.0, "fontSize": 9.5, "color": "#092B4A", "isBold": true, "align": "left"},
+    {"type": "text", "id": "job_2_company", "text": "Networking Company, S.L. | January 2017 - April 2019", "x": 242.0, "y": 316.0, "width": 311.0, "fontSize": 9.0, "color": "#334155", "isBold": false, "align": "left"},
+    {"type": "text", "id": "job_2_bullets", "text": "- Website and social media maintenance.\n- Creation of banners and graphic content.\n- Writing content for blogs.", "x": 242.0, "y": 334.0, "width": 311.0, "fontSize": 8.8, "color": "#334155", "isBold": false, "align": "left"},
+
+    {"type": "shape", "id": "right_line_2", "x": 242.0, "y": 398.0, "width": 311.0, "height": 1.0, "locked": true, "backgroundColor": "#1E293B"},
+    {"type": "text", "id": "academic_heading", "text": "ACADEMIC DATA", "x": 242.0, "y": 420.0, "width": 250.0, "fontSize": 11.5, "color": "#092B4A", "isBold": false, "align": "left"},
+
+    {"type": "text", "id": "edu_1_uni", "text": "University of the Sun", "x": 242.0, "y": 446.0, "width": 280.0, "fontSize": 9.5, "color": "#092B4A", "isBold": true, "align": "left"},
+    {"type": "text", "id": "edu_1_deg", "text": "Master's degree in graphic arts | Current", "x": 242.0, "y": 460.0, "width": 311.0, "fontSize": 9.0, "color": "#334155", "isBold": false, "align": "left"},
+
+    {"type": "text", "id": "edu_2_uni", "text": "University of the Sea", "x": 242.0, "y": 486.0, "width": 280.0, "fontSize": 9.5, "color": "#092B4A", "isBold": true, "align": "left"},
+    {"type": "text", "id": "edu_2_deg", "text": "Graphic Arts Studies | September 2017 - 2021", "x": 242.0, "y": 500.0, "width": 311.0, "fontSize": 9.0, "color": "#334155", "isBold": false, "align": "left"},
+
+    {"type": "text", "id": "edu_3_uni", "text": "San Juan Study Center", "x": 242.0, "y": 526.0, "width": 280.0, "fontSize": 9.5, "color": "#092B4A", "isBold": true, "align": "left"},
+    {"type": "text", "id": "edu_3_deg", "text": "Animation Studies | September 2015 - July 2017", "x": 242.0, "y": 540.0, "width": 311.0, "fontSize": 9.0, "color": "#334155", "isBold": false, "align": "left"},
+
+    {"type": "text", "id": "edu_4_uni", "text": "Business school", "x": 242.0, "y": 566.0, "width": 280.0, "fontSize": 9.5, "color": "#092B4A", "isBold": true, "align": "left"},
+    {"type": "text", "id": "edu_4_deg", "text": "Advertising Studies | September 2015 - July 2017", "x": 242.0, "y": 580.0, "width": 311.0, "fontSize": 9.0, "color": "#334155", "isBold": false, "align": "left"},
+
+    {"type": "shape", "id": "right_line_3_left", "x": 242.0, "y": 626.0, "width": 142.0, "height": 1.0, "locked": true, "backgroundColor": "#1E293B"},
+    {"type": "shape", "id": "right_line_3_right", "x": 398.0, "y": 626.0, "width": 155.0, "height": 1.0, "locked": true, "backgroundColor": "#1E293B"},
+
+    {"type": "text", "id": "programs_heading", "text": "PROGRAMS", "x": 242.0, "y": 648.0, "width": 142.0, "fontSize": 11.5, "color": "#092B4A", "isBold": false, "align": "left"},
+    {"type": "text", "id": "programs_list", "text": "- Web page design.\n- Logo design.\n- Brand image.\n- Social media management.\n- Poster design.\n- Application design.\n- Content creation.\n- Definition of strategies.", "x": 242.0, "y": 674.0, "width": 150.0, "fontSize": 8.6, "color": "#334155", "isBold": false, "align": "left"},
+
+    {"type": "text", "id": "languages_heading", "text": "LANGUAGES", "x": 398.0, "y": 648.0, "width": 155.0, "fontSize": 11.5, "color": "#092B4A", "isBold": false, "align": "left"},
+    {"type": "text", "id": "lang_1_title", "text": "Spanish:", "x": 398.0, "y": 674.0, "width": 140.0, "fontSize": 9.0, "color": "#092B4A", "isBold": true, "align": "left"},
+    {"type": "text", "id": "lang_1_level", "text": "High level.", "x": 398.0, "y": 687.0, "width": 140.0, "fontSize": 8.8, "color": "#334155", "isBold": false, "align": "left"},
+    {"type": "text", "id": "lang_2_title", "text": "English:", "x": 398.0, "y": 712.0, "width": 140.0, "fontSize": 9.0, "color": "#092B4A", "isBold": true, "align": "left"},
+    {"type": "text", "id": "lang_2_level", "text": "Native.", "x": 398.0, "y": 725.0, "width": 140.0, "fontSize": 8.8, "color": "#334155", "isBold": false, "align": "left"}
+  ]
+}
