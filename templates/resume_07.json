@@ -1,0 +1,89 @@
+{
+  "id": "resume_07",
+  "pageWidth": 595,
+  "pageHeight": 842,
+  "backgroundColor": "#FFFFFF",
+  "elements": [
+    {"type": "shape", "id": "top_sky_bg", "x": 0.0, "y": 0.0, "width": 595.0, "height": 282.0, "locked": true, "backgroundColor": "#CFE4F7", "cornerRadius": 0.0},
+
+    {"type": "shape", "id": "sticky_role_shadow", "x": 450.0, "y": 67.0, "width": 145.0, "height": 1.5, "locked": true, "backgroundColor": "#5C5449", "cornerRadius": 0.0},
+    {"type": "shape", "id": "sticky_role_bg", "x": 450.0, "y": 26.0, "width": 145.0, "height": 41.0, "locked": true, "backgroundColor": "#FAD284", "cornerRadius": 0.0},
+    {"type": "text", "id": "role_badge_text", "text": "graphic\ndesigner", "x": 465.0, "y": 32.0, "width": 105.0, "fontSize": 12.5, "color": "#1F2937", "isBold": true, "align": "center"},
+
+    {"type": "shape", "id": "photo_frame_bg", "x": 33.0, "y": 58.0, "width": 184.0, "height": 183.0, "locked": true, "backgroundColor": "#6BB5F2", "cornerRadius": 14.0},
+    {"type": "image", "id": "profile_pic", "x": 43.0, "y": 67.0, "width": 164.0, "height": 165.0, "isCircle": false, "locked": false, "imageUrl": ""},
+    {"type": "image", "id": "doodle_star_tl", "x": 20.0, "y": 47.0, "width": 40.0, "height": 40.0, "isCircle": false, "locked": true, "imageUrl": ""},
+
+    {"type": "text", "id": "first_name", "text": "OLIVIA", "x": 243.0, "y": 72.0, "width": 240.0, "fontSize": 38.0, "color": "#EB7BB0", "isBold": true, "align": "left"},
+    {"type": "text", "id": "last_name", "text": "WILSON", "x": 243.0, "y": 115.0, "width": 270.0, "fontSize": 38.0, "color": "#EB7BB0", "isBold": true, "align": "left"},
+
+    {"type": "image", "id": "doodle_arch", "x": 500.0, "y": 124.0, "width": 32.0, "height": 28.0, "isCircle": false, "locked": true, "imageUrl": ""},
+    {"type": "image", "id": "doodle_pill", "x": 546.0, "y": 157.0, "width": 22.0, "height": 14.0, "isCircle": false, "locked": true, "imageUrl": ""},
+    {"type": "image", "id": "doodle_leaf", "x": 506.0, "y": 175.0, "width": 34.0, "height": 38.0, "isCircle": false, "locked": true, "imageUrl": ""},
+
+    {"type": "shape", "id": "contact_pill_shadow", "x": 251.0, "y": 198.0, "width": 237.0, "height": 50.0, "locked": true, "backgroundColor": "#A5BA68", "cornerRadius": 18.0},
+    {"type": "shape", "id": "contact_pill_bg", "x": 245.0, "y": 193.0, "width": 237.0, "height": 49.0, "locked": true, "backgroundColor": "#FFFFFF", "cornerRadius": 18.0},
+
+    {"type": "image", "id": "icon_phone", "x": 257.0, "y": 199.0, "width": 16.0, "height": 16.0, "isCircle": true, "locked": true, "imageUrl": ""},
+    {"type": "text", "id": "phone", "text": "+123-456-7890", "x": 278.0, "y": 202.0, "width": 82.0, "fontSize": 7.5, "color": "#1F2937", "isBold": false, "align": "left"},
+
+    {"type": "image", "id": "icon_location", "x": 257.0, "y": 219.0, "width": 16.0, "height": 16.0, "isCircle": true, "locked": true, "imageUrl": ""},
+    {"type": "text", "id": "address", "text": "123 Anywhere St.,\nAny City, ST 12345", "x": 278.0, "y": 218.0, "width": 84.0, "fontSize": 7.0, "color": "#1F2937", "isBold": false, "align": "left"},
+
+    {"type": "image", "id": "icon_web", "x": 363.0, "y": 199.0, "width": 16.0, "height": 16.0, "isCircle": true, "locked": true, "imageUrl": ""},
+    {"type": "text", "id": "website", "text": "@reallygreatsite", "x": 384.0, "y": 202.0, "width": 92.0, "fontSize": 7.5, "color": "#1F2937", "isBold": false, "align": "left"},
+
+    {"type": "image", "id": "icon_email", "x": 363.0, "y": 219.0, "width": 16.0, "height": 16.0, "isCircle": true, "locked": true, "imageUrl": ""},
+    {"type": "text", "id": "email", "text": "hello@reallygrea\ntsite.com", "x": 384.0, "y": 218.0, "width": 92.0, "fontSize": 7.0, "color": "#1F2937", "isBold": false, "align": "left"},
+
+    {"type": "image", "id": "spiral_rings", "x": 28.0, "y": 269.0, "width": 524.0, "height": 37.0, "isCircle": false, "locked": true, "imageUrl": ""},
+
+    {"type": "shape", "id": "card_about_bg", "x": 35.0, "y": 332.0, "width": 246.0, "height": 216.0, "locked": true, "backgroundColor": "#F9E7ED", "cornerRadius": 4.0},
+    {"type": "shape", "id": "about_line_1", "x": 42.0, "y": 386.0, "width": 232.0, "height": 0.8, "locked": true, "backgroundColor": "#E5D0D8"},
+    {"type": "shape", "id": "about_line_2", "x": 42.0, "y": 408.0, "width": 232.0, "height": 0.8, "locked": true, "backgroundColor": "#E5D0D8"},
+    {"type": "shape", "id": "about_line_3", "x": 42.0, "y": 430.0, "width": 232.0, "height": 0.8, "locked": true, "backgroundColor": "#E5D0D8"},
+    {"type": "shape", "id": "about_line_4", "x": 42.0, "y": 452.0, "width": 232.0, "height": 0.8, "locked": true, "backgroundColor": "#E5D0D8"},
+    {"type": "shape", "id": "about_line_5", "x": 42.0, "y": 474.0, "width": 232.0, "height": 0.8, "locked": true, "backgroundColor": "#E5D0D8"},
+    {"type": "shape", "id": "about_line_6", "x": 42.0, "y": 496.0, "width": 232.0, "height": 0.8, "locked": true, "backgroundColor": "#E5D0D8"},
+    {"type": "shape", "id": "about_line_7", "x": 42.0, "y": 518.0, "width": 232.0, "height": 0.8, "locked": true, "backgroundColor": "#E5D0D8"},
+
+    {"type": "shape", "id": "ribbon_about", "x": 35.0, "y": 342.0, "width": 144.0, "height": 31.0, "locked": true, "backgroundColor": "#6CB5F2", "cornerRadius": 4.0},
+    {"type": "text", "id": "about_heading", "text": "about me", "x": 48.0, "y": 349.0, "width": 110.0, "fontSize": 12.0, "color": "#FFFFFF", "isBold": true, "align": "center"},
+    {"type": "text", "id": "about_body", "text": "I'm a graphic designer with a passion for clean, effective visual communication. I've worked on a variety of design projects including layouts, social media graphics, and branding materials. I enjoy solving visual problems and bringing ideas to life through color, typography, and composition.", "x": 56.0, "y": 393.0, "width": 212.0, "fontSize": 8.3, "color": "#1F2937", "isBold": false, "align": "left"},
+
+    {"type": "shape", "id": "card_edu_bg", "x": 48.0, "y": 604.0, "width": 233.0, "height": 112.0, "locked": true, "backgroundColor": "#FAD58B", "cornerRadius": 4.0},
+    {"type": "shape", "id": "edu_line_1", "x": 48.0, "y": 615.0, "width": 233.0, "height": 0.8, "locked": true, "backgroundColor": "#4B5563"},
+    {"type": "shape", "id": "edu_line_2", "x": 48.0, "y": 625.0, "width": 233.0, "height": 0.8, "locked": true, "backgroundColor": "#4B5563"},
+    {"type": "shape", "id": "ribbon_education", "x": 35.0, "y": 575.0, "width": 138.0, "height": 29.0, "locked": true, "backgroundColor": "#EE86B7", "cornerRadius": 14.5},
+    {"type": "text", "id": "edu_heading", "text": "education", "x": 48.0, "y": 581.5, "width": 112.0, "fontSize": 12.0, "color": "#FFFFFF", "isBold": true, "align": "center"},
+
+    {"type": "text", "id": "edu_1_degree", "text": "Bachelor's Degree in Graphic Design", "x": 62.0, "y": 635.0, "width": 205.0, "fontSize": 8.2, "color": "#111827", "isBold": true, "align": "left"},
+    {"type": "text", "id": "edu_1_uni", "text": "Brocelle University / 2014 - 2018", "x": 62.0, "y": 647.5, "width": 205.0, "fontSize": 8.0, "color": "#1F2937", "isBold": false, "align": "left"},
+    {"type": "text", "id": "edu_2_degree", "text": "Professional Course in Adobe Creative Suite", "x": 62.0, "y": 668.0, "width": 205.0, "fontSize": 8.2, "color": "#111827", "isBold": true, "align": "left"},
+    {"type": "text", "id": "edu_2_uni", "text": "Brocelle Institue / 2020", "x": 62.0, "y": 691.0, "width": 205.0, "fontSize": 8.0, "color": "#1F2937", "isBold": false, "align": "left"},
+
+    {"type": "shape", "id": "card_skills_bg", "x": 46.0, "y": 740.0, "width": 235.0, "height": 82.0, "locked": true, "backgroundColor": "#D3E5F8", "cornerRadius": 16.0},
+    {"type": "shape", "id": "ribbon_skills", "x": 35.0, "y": 726.0, "width": 128.0, "height": 29.0, "locked": true, "backgroundColor": "#2C567E", "cornerRadius": 4.0},
+    {"type": "text", "id": "skills_heading", "text": "skills", "x": 46.0, "y": 732.5, "width": 105.0, "fontSize": 12.0, "color": "#FFFFFF", "isBold": true, "align": "center"},
+
+    {"type": "text", "id": "skill_col_1", "text": "Layout and\ntypography\ndesign", "x": 62.0, "y": 781.0, "width": 62.0, "fontSize": 7.8, "color": "#1F2937", "isBold": false, "align": "left"},
+    {"type": "text", "id": "skill_col_2", "text": "Branding\nand visual\nidentity", "x": 127.0, "y": 781.0, "width": 58.0, "fontSize": 7.8, "color": "#1F2937", "isBold": false, "align": "left"},
+    {"type": "text", "id": "skill_col_3", "text": "Color theory\nand\ncomposition", "x": 189.0, "y": 781.0, "width": 72.0, "fontSize": 7.8, "color": "#1F2937", "isBold": false, "align": "left"},
+
+    {"type": "shape", "id": "card_exp_bg", "x": 303.0, "y": 332.0, "width": 260.0, "height": 466.0, "locked": true, "backgroundColor": "#DCF3D9", "cornerRadius": 2.0},
+    {"type": "shape", "id": "exp_line_1", "x": 303.0, "y": 344.0, "width": 260.0, "height": 0.7, "locked": true, "backgroundColor": "#6B7280"},
+    {"type": "shape", "id": "exp_line_2", "x": 303.0, "y": 382.0, "width": 260.0, "height": 0.7, "locked": true, "backgroundColor": "#6B7280"},
+    {"type": "text", "id": "exp_heading", "text": "experience", "x": 338.0, "y": 353.0, "width": 180.0, "fontSize": 13.5, "color": "#1F2937", "isBold": true, "align": "left"},
+
+    {"type": "text", "id": "job_1_title", "text": "Graphic Design Intern\nRimberio Company / 2015 -\n2016", "x": 338.0, "y": 403.0, "width": 185.0, "fontSize": 8.8, "color": "#111827", "isBold": true, "align": "left"},
+    {"type": "text", "id": "job_1_bullets", "text": "•  Edited digital assets for\n    marketing and social\n    campaigns.\n•  Assisted in preparing print-\n    ready materials.", "x": 342.0, "y": 441.0, "width": 185.0, "fontSize": 8.2, "color": "#1F2937", "isBold": false, "align": "left"},
+
+    {"type": "text", "id": "job_2_title", "text": "Junior Graphic Designer\nRimberio Company / 2017 -\n2020", "x": 338.0, "y": 521.0, "width": 185.0, "fontSize": 8.8, "color": "#111827", "isBold": true, "align": "left"},
+    {"type": "text", "id": "job_2_bullets", "text": "•  Collaborated with\n    copywriters and project\n    leads to align messages.\n•  Revised designs based on\n    stakeholder feedback.", "x": 342.0, "y": 559.0, "width": 185.0, "fontSize": 8.2, "color": "#1F2937", "isBold": false, "align": "left"},
+
+    {"type": "text", "id": "job_3_title", "text": "Graphic Designer\nRimberio Company / 2021 -\nPresent", "x": 338.0, "y": 639.0, "width": 185.0, "fontSize": 8.8, "color": "#111827", "isBold": true, "align": "left"},
+    {"type": "text", "id": "job_3_bullets", "text": "•  Developed consistent\n    branding for client\n    materials.\n•  Presented visual proposals\n    to internal and external\n    teams.", "x": 342.0, "y": 677.0, "width": 185.0, "fontSize": 8.2, "color": "#1F2937", "isBold": false, "align": "left"},
+
+    {"type": "shape", "id": "bottom_pink_bar", "x": 297.0, "y": 806.0, "width": 263.0, "height": 12.0, "locked": true, "backgroundColor": "#F59AC6", "cornerRadius": 6.0}
+  ]
+}
