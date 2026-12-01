@@ -1,0 +1,31 @@
+{
+  "id": "letter_01",
+  "pageWidth": 595,
+  "pageHeight": 842,
+  "backgroundColor": "#FFFFFF",
+  "elements": [
+    {"type": "shape", "id": "header_block", "x": 0.0, "y": 0.0, "width": 291.6, "height": 127.1, "locked": true, "backgroundColor": "#5C508C", "cornerRadius": 0.0},
+    {"type": "shape", "id": "header_line", "x": 292.9, "y": 125.8, "width": 302.1, "height": 1.3, "locked": true, "backgroundColor": "#5C508C", "cornerRadius": 0.0},
+    {"type": "text", "id": "company_name", "text": "LARANA\nINC.", "x": 37.0, "y": 40.0, "width": 190, "fontSize": 21, "color": "#FFFFFF", "isBold": true, "align": "left"},
+    {"type": "text", "id": "company_address_1", "text": "123 Anywhere St.\nAny City, ST 12345", "x": 294.6, "y": 27.4, "width": 261.3, "fontSize": 11.2, "color": "#33305E", "isBold": false, "align": "right"},
+    {"type": "text", "id": "company_email", "text": "Email: hello@reallygreatsite.com", "x": 294.6, "y": 63.2, "width": 261.3, "fontSize": 11.2, "color": "#33305E", "isBold": false, "align": "right"},
+    {"type": "text", "id": "company_phone", "text": "Phone: +123-456-7890", "x": 294.6, "y": 81.3, "width": 261.3, "fontSize": 11.2, "color": "#33305E", "isBold": false, "align": "right"},
+    {"type": "text", "id": "letter_date", "text": "December 23, 2024", "x": 294.6, "y": 104.5, "width": 261.3, "fontSize": 11, "color": "#33305E", "isBold": true, "align": "right"},
+    {"type": "text", "id": "letter_title", "text": "BUSINESS PROPOSAL FOR DISTRIBUTION\nPARTNERSHIP", "x": 37.0, "y": 152.9, "width": 518.8, "fontSize": 15, "color": "#33305E", "isBold": true, "align": "center"},
+    {"type": "text", "id": "recipient_name", "text": "Mr. Soo Jin Ae", "x": 36.6, "y": 234.1, "width": 200, "fontSize": 9.4, "color": "#33305E", "isBold": true, "align": "left"},
+    {"type": "text", "id": "recipient_details", "text": "Director of Operations\nIngoude Company\n123 Anywhere St.\nAny City, ST 12345", "x": 36.6, "y": 248.1, "width": 200, "fontSize": 9.2, "color": "#33305E", "isBold": false, "align": "left"},
+    {"type": "text", "id": "salutation", "text": "Dear Mr. Soo Jin Ae,", "x": 36.6, "y": 350.6, "width": 200, "fontSize": 7.2, "color": "#33305E", "isBold": false, "align": "left"},
+    {"type": "text", "id": "intro_body", "text": "I hope this message finds you well. I am writing to introduce Larana Inc., a leading provider of our product or service, and to\npropose a strategic distribution partnership with Ingoude Company. We have been following Ingoude Company’s\nremarkable growth in the specific industry sector and believe that a collaboration between our organizations would be\nmutually beneficial. Your reputation for excellence and vast distribution network aligns perfectly with our mission to deliver\ninnovative, sustainable products to a broader market.", "x": 36.6, "y": 374.5, "width": 525, "fontSize": 7.2, "color": "#33305E", "isBold": false, "align": "left"},
+    {"type": "text", "id": "offers_heading", "text": "What Larana Inc. Offers:", "x": 36.6, "y": 446.5, "width": 200, "fontSize": 8.0, "color": "#33305E", "isBold": true, "align": "left"},
+    {"type": "text", "id": "offers_bullets", "text": "•  Innovative Products: Our product/service name stands out for its unique feature or benefit.\n•  Exclusive Distributor Benefits: Competitive pricing, volume-based discounts, and priority access to new product\n    launches.\n•  Marketing Support: Customized promotional materials and dedicated training sessions for your team.", "x": 41.2, "y": 460.0, "width": 525, "fontSize": 7.2, "color": "#33305E", "isBold": false, "align": "left"},
+    {"type": "text", "id": "why_heading", "text": "Why Ingoude Company?", "x": 36.6, "y": 521.4, "width": 200, "fontSize": 8.0, "color": "#33305E", "isBold": true, "align": "left"},
+    {"type": "text", "id": "why_body", "text": "We admire Ingoude Company’s commitment to delivering sustainable solutions to clients. Your extensive network and\nindustry expertise make you an ideal partner to bring our products to a wider audience efficiently.", "x": 36.6, "y": 534.9, "width": 525, "fontSize": 7.2, "color": "#33305E", "isBold": false, "align": "left"},
+    {"type": "text", "id": "next_heading", "text": "Next Steps:", "x": 36.6, "y": 570.6, "width": 200, "fontSize": 8.0, "color": "#33305E", "isBold": true, "align": "left"},
+    {"type": "text", "id": "next_body", "text": "We would be delighted to schedule a meeting or call to discuss the terms of our partnership and explore how our\ncollaboration can drive success for both parties. Please let us know your availability at your earliest convenience.", "x": 36.6, "y": 584.1, "width": 525, "fontSize": 7.2, "color": "#33305E", "isBold": false, "align": "left"},
+    {"type": "text", "id": "closing_body", "text": "Thank you for considering this opportunity. We are confident that this partnership will pave the way for significant growth\nand shared success.", "x": 36.6, "y": 620.3, "width": 525, "fontSize": 7.2, "color": "#33305E", "isBold": false, "align": "left"},
+    {"type": "text", "id": "regards", "text": "Warm regards,", "x": 36.6, "y": 675.5, "width": 200, "fontSize": 9.5, "color": "#33305E", "isBold": false, "align": "left"},
+    {"type": "image", "id": "signature", "x": 36.6, "y": 693.5, "width": 80.0, "height": 35.8, "isCircle": false, "imageUrl": ""},
+    {"type": "text", "id": "sender_name", "text": "Lars Peeters", "x": 36.6, "y": 735.3, "width": 200, "fontSize": 9.4, "color": "#33305E", "isBold": true, "align": "left"},
+    {"type": "text", "id": "sender_details", "text": "Business Development Manager\nLarana Inc.\nEmail: hello@reallygreatsite.com\nPhone: +123-456-7890", "x": 36.6, "y": 749.3, "width": 220, "fontSize": 9.2, "color": "#33305E", "isBold": false, "align": "left"}
+  ]
+}
