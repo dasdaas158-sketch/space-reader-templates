@@ -2,14 +2,102 @@
   "id": "letter_02",
   "pageWidth": 595,
   "pageHeight": 842,
-  "backgroundColor": "#FAF9F8",
+  "backgroundColor": "#F5F0EB",
   "elements": [
-    {"type": "shape", "id": "paper", "x": 17.3, "y": 17.7, "width": 560.5, "height": 805.8, "locked": true, "backgroundColor": "#F7F7F7", "cornerRadius": 0.0},
-    {"type": "text", "id": "salutation", "text": "Dear Samira Hadid,", "x": 86.7, "y": 147.5, "width": 260, "fontSize": 16.5, "color": "#2A3F63", "isBold": true, "align": "left"},
-    {"type": "text", "id": "body_1", "text": "Lorem ipsum dolor sit amet, consectetur\nadipiscing elit. Morbi tincidunt scelerisque\nrisus, volutpat tempus turpis. Donec\nelementum nunc a ornare volutpat.", "x": 86.7, "y": 216.8, "width": 450, "fontSize": 16, "color": "#2A3F63", "isBold": false, "align": "left"},
-    {"type": "text", "id": "body_2", "text": "Curabitur porta euismod elit, eleifend facilisis\nlacus pellentesque varius. Aliquam quis neque\nac ante dapibus aliquam. Curabitur placerat\nsem elit, sit amet laoreet justo condimentum\nnec. Donec tempor arcu urna, feugiat\neuismod eros tempus eget. Nunc vel\nmalesuada justo.", "x": 86.7, "y": 355.2, "width": 450, "fontSize": 16, "color": "#2A3F63", "isBold": false, "align": "left"},
-    {"type": "text", "id": "thank_you", "text": "Thank You", "x": 42.1, "y": 592.7, "width": 510.8, "fontSize": 40, "color": "#2A3F63", "isBold": true, "align": "center"},
-    {"type": "text", "id": "closing", "text": "Sincerely,", "x": 357.7, "y": 686.3, "width": 157.4, "fontSize": 14.5, "color": "#2A3F63", "isBold": false, "align": "center"},
-    {"type": "text", "id": "sender_name", "text": "Juliana & Ketut", "x": 357.7, "y": 743.0, "width": 157.4, "fontSize": 14, "color": "#2A3F63", "isBold": true, "align": "center"}
+    {
+      "type": "image",
+      "id": "floral_top_right",
+      "x": 390.0,
+      "y": 0.0,
+      "width": 205.0,
+      "height": 210.0,
+      "locked": true,
+      "isCircle": false,
+      "imageUrl": ""
+    },
+    {
+      "type": "image",
+      "id": "floral_bottom_left",
+      "x": 0.0,
+      "y": 640.0,
+      "width": 195.0,
+      "height": 202.0,
+      "locked": true,
+      "isCircle": false,
+      "imageUrl": ""
+    },
+    {
+      "type": "text",
+      "id": "salutation",
+      "text": "Dear Samira Hadid,",
+      "x": 60.0,
+      "y": 148.0,
+      "width": 400.0,
+      "fontSize": 13.0,
+      "color": "#1B2A4A",
+      "isBold": true,
+      "align": "left"
+    },
+    {
+      "type": "text",
+      "id": "paragraph_1",
+      "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi tincidunt scelerisque risus, volutpat tempus turpis. Donec elementum nunc a ornare volutpat.",
+      "x": 60.0,
+      "y": 210.0,
+      "width": 440.0,
+      "fontSize": 11.5,
+      "color": "#1B2A4A",
+      "isBold": false,
+      "align": "justify"
+    },
+    {
+      "type": "text",
+      "id": "paragraph_2",
+      "text": "Curabitur porta euismod elit, eleifend facilisis lacus pellentesque varius. Aliquam quis neque ac ante dapibus aliquam. Curabitur placerat sem elit, sit amet laoreet justo condimentum nec. Donec tempor arcu urna, feugiat euismod eros tempus eget. Nunc vel malesuada justo.",
+      "x": 60.0,
+      "y": 335.0,
+      "width": 440.0,
+      "fontSize": 11.5,
+      "color": "#1B2A4A",
+      "isBold": false,
+      "align": "justify"
+    },
+    {
+      "type": "text",
+      "id": "thankyou_script",
+      "text": "Thank You",
+      "x": 130.0,
+      "y": 530.0,
+      "width": 300.0,
+      "fontSize": 46.0,
+      "color": "#1B2A4A",
+      "isBold": false,
+      "align": "center",
+      "fontFamily": "Dancing Script"
+    },
+    {
+      "type": "text",
+      "id": "closing",
+      "text": "Sincerely,",
+      "x": 300.0,
+      "y": 658.0,
+      "width": 220.0,
+      "fontSize": 11.5,
+      "color": "#1B2A4A",
+      "isBold": false,
+      "align": "right"
+    },
+    {
+      "type": "text",
+      "id": "sender_name",
+      "text": "Juliana & Ketut",
+      "x": 300.0,
+      "y": 695.0,
+      "width": 220.0,
+      "fontSize": 13.0,
+      "color": "#1B2A4A",
+      "isBold": true,
+      "align": "right"
+    }
   ]
 }
