@@ -24,7 +24,7 @@
     {"type": "text", "id": "next_body", "text": "We would be delighted to schedule a meeting or call to discuss the terms of our partnership and explore how our\ncollaboration can drive success for both parties. Please let us know your availability at your earliest convenience.", "x": 36.6, "y": 584.1, "width": 525, "fontSize": 7.2, "color": "#33305E", "isBold": false, "align": "left"},
     {"type": "text", "id": "closing_body", "text": "Thank you for considering this opportunity. We are confident that this partnership will pave the way for significant growth\nand shared success.", "x": 36.6, "y": 620.3, "width": 525, "fontSize": 7.2, "color": "#33305E", "isBold": false, "align": "left"},
     {"type": "text", "id": "regards", "text": "Warm regards,", "x": 36.6, "y": 675.5, "width": 200, "fontSize": 9.5, "color": "#33305E", "isBold": false, "align": "left"},
-    {"type": "image", "id": "signature", "x": 36.6, "y": 693.5, "width": 80.0, "height": 35.8, "isCircle": false, "imageUrl": ""},
+    {"type": "image", "id": "signature", "x": 36.6, "y": 693.5, "width": 80.0, "height": 40.8, "isCircle": false, "imageUrl": ""},
     {"type": "text", "id": "sender_name", "text": "Lars Peeters", "x": 36.6, "y": 735.3, "width": 200, "fontSize": 9.4, "color": "#33305E", "isBold": true, "align": "left"},
     {"type": "text", "id": "sender_details", "text": "Business Development Manager\nLarana Inc.\nEmail: hello@reallygreatsite.com\nPhone: +123-456-7890", "x": 36.6, "y": 749.3, "width": 220, "fontSize": 9.2, "color": "#33305E", "isBold": false, "align": "left"}
   ]
