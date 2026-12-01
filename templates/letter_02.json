@@ -1,0 +1,15 @@
+{
+  "id": "letter_02",
+  "pageWidth": 595,
+  "pageHeight": 842,
+  "backgroundColor": "#FAF9F8",
+  "elements": [
+    {"type": "shape", "id": "paper", "x": 17.3, "y": 17.7, "width": 560.5, "height": 805.8, "locked": true, "backgroundColor": "#F7F7F7", "cornerRadius": 0.0},
+    {"type": "text", "id": "salutation", "text": "Dear Samira Hadid,", "x": 86.7, "y": 147.5, "width": 260, "fontSize": 16.5, "color": "#2A3F63", "isBold": true, "align": "left"},
+    {"type": "text", "id": "body_1", "text": "Lorem ipsum dolor sit amet, consectetur\nadipiscing elit. Morbi tincidunt scelerisque\nrisus, volutpat tempus turpis. Donec\nelementum nunc a ornare volutpat.", "x": 86.7, "y": 216.8, "width": 450, "fontSize": 16, "color": "#2A3F63", "isBold": false, "align": "left"},
+    {"type": "text", "id": "body_2", "text": "Curabitur porta euismod elit, eleifend facilisis\nlacus pellentesque varius. Aliquam quis neque\nac ante dapibus aliquam. Curabitur placerat\nsem elit, sit amet laoreet justo condimentum\nnec. Donec tempor arcu urna, feugiat\neuismod eros tempus eget. Nunc vel\nmalesuada justo.", "x": 86.7, "y": 355.2, "width": 450, "fontSize": 16, "color": "#2A3F63", "isBold": false, "align": "left"},
+    {"type": "text", "id": "thank_you", "text": "Thank You", "x": 42.1, "y": 592.7, "width": 510.8, "fontSize": 40, "color": "#2A3F63", "isBold": true, "align": "center"},
+    {"type": "text", "id": "closing", "text": "Sincerely,", "x": 357.7, "y": 686.3, "width": 157.4, "fontSize": 14.5, "color": "#2A3F63", "isBold": false, "align": "center"},
+    {"type": "text", "id": "sender_name", "text": "Juliana & Ketut", "x": 357.7, "y": 743.0, "width": 157.4, "fontSize": 14, "color": "#2A3F63", "isBold": true, "align": "center"}
+  ]
+}
